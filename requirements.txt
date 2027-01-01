@@ -1,6 +1,6 @@
 bandit==1.9.4
 beautifulsoup4==4.15.0
-click==8.4.2
+click==8.5.1
 dask==2026.7.1
 distributed==2026.7.1
 flake8==7.3.0
