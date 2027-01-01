@@ -18,7 +18,7 @@ pyarrow==26.0.1
 pytest==9.1.1
 python-dotenv==1.2.2
 requests==2.34.2
-ruff==0.15.15
+ruff==0.17.8
 scikit-learn==1.6.1
 Sphinx==9.0.4
 SQLAlchemy==2.0.41
